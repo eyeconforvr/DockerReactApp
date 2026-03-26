@@ -33,7 +33,7 @@ USER root
 # change the ownerhip of the /app directory to the app user
 # chown -R<user>:<group> <directory>
 # chown command changes the user and/or group ownership for a specified file.
-RUN chown -R app:app
+RUN chown -R app:app .
 
 # change the user back to the app user
 USER app
